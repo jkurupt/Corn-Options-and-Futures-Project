@@ -1,0 +1,9 @@
+field,value
+Underlying,Corn (CBOT)
+Ticker,ZC (Yahoo: ZC=F)
+Contract size,"5,000 bushels"
+Minimum tick,0.0025 USD/bu ($12.50 per contract)
+Months,"Mar, May, Jul, Sep, Dec"
+Settlement,Physical delivery
+Option style,American (on futures)
+Exchange,CME Group (CBOT)
